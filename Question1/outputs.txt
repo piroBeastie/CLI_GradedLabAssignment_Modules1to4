@@ -1,0 +1,62 @@
+whoami
+nanak
+
+groups
+nanak adm cdrom sudo dip plugdev users
+
+pwd
+/home/nanak
+
+ls -l
+total 32
+drwxr-xr-x 2 nanak nanak 4096 Jul  7 04:50 Documents
+drwxr-xr-x 4 nanak nanak 4096 Jul  7 05:37 backups
+lrwxrwxrwx 1 nanak nanak   19 Jul  7 05:08 important_data_symlink.txt -> /important_data.txt
+-rw-r--r-- 1 nanak nanak   44 Jul  7 03:42 important_notes.txt
+-rw-r--r-- 1 nanak nanak   32 Dec 31 07:31 log.txt
+drwx------ 2 nanak nanak 4096 Jul  7 04:19 quaterly_reports
+drwx------ 2 nanak nanak 4096 Jul  7 04:50 reports
+-rw-r--r-- 1 nanak nanak   16 Jul  7 03:51 text.txt
+-rw-r--r-- 1 nanak nanak   32 Dec 31 07:28 user_info.txt
+
+wc -m user_info.txt
+32 user_info.txt
+
+man mkdir
+MKDIR(1)                                                                  User Commands                                                                 MKDIR(1)
+NAME
+       mkdir - make directories
+...
+-p, --parents
+       no error if existing, make parent directories as needed
+...
+
+ls ~ | sort
+Documents
+backups
+important_data_symlink.txt
+important_notes.txt
+log.txt
+quaterly_reports
+reports
+text.txt
+user_info.txt
+
+grep "admin" log.txt
+admin logged in
+
+uname -r
+6.6.87.2-microsoft-standard-WSL2
+
+ping -c 4 www.google.com
+PING www.google.com (142.251.43.100) 56(84) bytes of data.
+64 bytes from bkk02s03-in-f4.1e100.net (142.251.43.100): icmp_seq=1 ttl=116 time=21.0 ms
+64 bytes from bkk02s03-in-f4.1e100.net (142.251.43.100): icmp_seq=2 ttl=116 time=21.1 ms
+64 bytes from bkk02s03-in-f4.1e100.net (142.251.43.100): icmp_seq=3 ttl=116 time=22.1 ms
+64 bytes from bkk02s03-in-f4.1e100.net (142.251.43.100): icmp_seq=4 ttl=116 time=34.3 ms
+
+--- www.google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss
+
+uptime
+07:33:00 up 9 min,  1 user,  load average: 0.00, 0.00, 0.00

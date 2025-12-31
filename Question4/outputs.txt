@@ -1,0 +1,54 @@
+uptime
+10:14:30 up  2:22,  1 user,  load average: 0.00, 0.00, 0.00
+
+ps -u nanak
+    PID TTY          TIME CMD
+    346 pts/0    00:00:00 bash
+    360 ?        00:00:00 systemd
+    361 ?        00:00:00 (sd-pam)
+    372 pts/1    00:00:00 bash
+   1177 pts/0    00:00:00 ps
+
+top -u nanak
+All user processes showed 0.0% CPU usage, indicating the system was mostly idle.
+
+sleep 300 &
+[1] 1183
+
+jobs
+[1]+  Running                 sleep 300 &
+
+sleep 600 &
+[1] 1200
+
+jobs -l
+[1]+  1200 Running                 sleep 600 &
+
+renice 10 -p 1200
+1200 (process ID) old priority 0, new priority 10
+
+ps -o pid,ni,cmd -p 1200
+    PID  NI CMD
+   1200  10 sleep 600
+
+free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       615Mi       6.9Gi       3.7Mi       288Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+df -h ~
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.1G  954G   1% /
+
+echo $SHELL
+/bin/bash
+
+uname -a > system_report.txt
+Linux Legion 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 GNU/Linux
+
+ncdu ~
+Top directories by size in /home/nanak:
+- project_documents (16.0 KiB)
+- backups (12.0 KiB)
+- .config (8.0 KiB)
+Other files and directories occupy smaller disk space.

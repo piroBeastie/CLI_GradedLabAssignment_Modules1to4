@@ -1,0 +1,22 @@
+mkdir ~/documents
+
+cd ~/documents
+touch plan.txt
+
+echo "This is a sample project plan for organizing files." > plan.txt
+
+ls -l plan.txt
+
+cp plan.txt plan_copy.txt
+
+cd ~
+mv documents project_documents
+
+cd project_documents
+mkdir archive
+
+mv plan_copy.txt archive/
+
+ls -R project_documents
+
+realpath archive/plan_copy.txt

@@ -1,0 +1,19 @@
+1. A file named sample_data.txt was created in the home directory and sample text was written into it.
+
+2. A hard link named sample_hard.txt was created, which points to the same inode as the original file.
+
+3. A symbolic (soft) link named sample_soft.txt was created, which points to the original file path.
+
+4. The inode numbers were displayed using ls -i, showing that sample_data.txt and sample_hard.txt share the same inode, while the symbolic link has a different inode.
+
+5. Files sharing the same inode indicate hard links because they reference the same data on disk, whereas symbolic links have their own inode.
+
+6. The ls -l command was used to display detailed metadata such as permissions, ownership, file size, and link count.
+
+7. The du -h command displayed disk usage of the home directory in a human-readable format.
+
+8. The ls -lh command showed the size of each file and directory in the home directory in a readable format.
+
+9. After deleting the symbolic link, the original file sample_data.txt remained unaffected, confirming that soft links do not store actual data.
+
+10. The du command shows disk usage at the directory level, while the df command displays overall filesystem disk space usage and availability.

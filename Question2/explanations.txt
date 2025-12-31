@@ -1,0 +1,19 @@
+1. The mkdir command creates a directory named documents inside my home directory to store project files.
+
+2. The cd command navigates into the documents directory, and touch creates an empty file named plan.txt.
+
+3. This command writes sample project-related text into the plan.txt file.
+
+4. The ls -l command displays permissions, ownership, and other metadata of plan.txt, confirming my username as the owner.
+
+5. The cp command creates a duplicate of plan.txt named plan_copy.txt.
+
+6. The mv command renames the documents directory to project_documents for better clarity.
+
+7. A subdirectory named archive is created inside project_documents to store older files.
+
+8. The plan_copy.txt file is moved into the archive directory for organization.
+
+9. The ls -R command lists all files and subdirectories recursively, showing the complete directory structure.
+
+10. The realpath command displays the absolute path of plan_copy.txt after it was moved to the archive directory.

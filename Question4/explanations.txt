@@ -1,0 +1,19 @@
+1. The uptime command was used to display how long the system has been running, along with the number of active users and load average.
+
+2. The ps -u command listed all processes currently running under my user account.
+
+3. The top command was used to analyze CPU usage, showing that all user processes were idle with 0.0% CPU utilization.
+
+4. A sleep command was started in the background to demonstrate background process execution, and its status was verified using the jobs command.
+
+5. The renice command was used to change the priority of a running process, and the updated niceness value was verified using ps.
+
+6. The free -h command displayed memory usage in a human-readable format, including RAM and swap usage.
+
+7. The df -h command showed disk space usage of the filesystem where my home directory resides.
+
+8. The echo $SHELL command displayed the name of the shell currently being used.
+
+9. Output redirection was demonstrated by saving system information from uname -a into a file named system_report.txt.
+
+10. The ncdu tool was used to visualize disk usage interactively, showing that project_documents and backups were the largest directories in the home directory.

@@ -1,0 +1,24 @@
+uptime
+
+ps -u nanak
+
+top -u nanak
+
+sleep 300 &
+jobs
+
+sleep 600 &
+jobs -l
+renice 10 -p 1200
+ps -o pid,ni,cmd -p 1200
+
+free -h
+
+df -h ~
+
+echo $SHELL
+
+uname -a > system_report.txt
+cat system_report.txt
+
+ncdu ~

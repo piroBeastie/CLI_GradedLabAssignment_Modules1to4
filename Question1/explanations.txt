@@ -1,0 +1,19 @@
+1. The whoami command displays the currently logged-in user, confirming my login identity. The groups command shows all Linux groups that my user account belongs to.
+
+2. The pwd command prints the present working directory. The ls -l command lists files and directories in long format, showing permissions, ownership, and sizes.
+
+3. This command creates a file named user_info.txt and writes the message "Linux user environment verified" into it.
+
+4. The wc -m command displays the total number of characters present in the user_info.txt file.
+
+5. The mkdir manual page was accessed to understand its options. The -p option allows creating parent directories if they do not already exist.
+
+6. This command lists the contents of the home directory and sorts them alphabetically.
+
+7. The grep command searches for the word "admin" in the log.txt file and displays only the matching lines.
+
+8. The uname -r command displays the Linux kernel version currently running on the system.
+
+9. The ping command sends ICMP packets to www.google.com to verify network connectivity.
+
+10. The uptime command shows how long the system has been running, the number of logged-in users, and the system load average.
